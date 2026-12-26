@@ -1,4 +1,4 @@
-// Deterministic seeded RNG so every seed builds the identical Nusa Rimba II island (16 landmarks).
+// Deterministic seeded RNG so every seed builds the identical Nusa Rimba III island (16 landmarks).
 export function makeRng(seed) {
   let s = (seed >>> 0) || 1;
   return function rng() {
@@ -6,6 +6,7 @@ export function makeRng(seed) {
     return s / 4294967296;
   };
 }
+// Stable 2D hash for terrain shading, sky stars and horizon ridge peaks.
 export function hash2(x, y, seed) {
   let h = (x * 374761393 + y * 668265263 + seed * 974634) >>> 0;
   h = (h ^ (h >> 13)) >>> 0;

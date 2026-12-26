@@ -1,4 +1,4 @@
-// Nusa Rimba II entry point: canvas loop, fixed-step simulation, 16-landmark codex, upgrades, fast travel.
+// Nusa Rimba III entry point: canvas loop, fixed-step simulation, 16-landmark codex, upgrades, fast travel.
 import { LANDMARKS, STEP, UPGRADES, VIEW } from './config.js';
 import { buyUpgrade, createWorld, fastTravel, interact, stepWorld } from './world.js';
 import { cameraFor, drawWorld } from './render.js';
@@ -13,7 +13,7 @@ const seed = Number(params.get('seed')) || 7;
 let state = createWorld(seed);
 const shot = params.get('shot');
 if (shot) stageShot(shot, state);
-else state.toast = { text: '🌏 Nusa Rimba II — 16 landmark, 12 quest! Bicara Kapten Sari (E), naik motor/perahu/balon, ikuti rute emas.', t: 6 };
+else state.toast = { text: '🌏 Nusa Rimba III — 16 landmark, 12 quest! Bicara Kapten Sari (E), naik motor/perahu/balon, ikuti rute emas ke horizon.', t: 6 };
 
 function resize() {
   const scale = Math.min(innerWidth / VIEW.width, innerHeight / VIEW.height);

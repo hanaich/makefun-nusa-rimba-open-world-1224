@@ -1,4 +1,4 @@
-// Nusa Rimba II configuration: world size, speeds, colours and all sixteen named landmarks.
+// Nusa Rimba III configuration: world size, speeds, colours and all sixteen named landmarks.
 export const VIEW = { width: 1280, height: 800 };
 export const WORLD = { width: 4800, height: 3600 };
 export const STEP = 1 / 60;
@@ -59,7 +59,7 @@ export const QUESTS = [
   { title: 'Mata Air Oasis Pasir', desc: 'Seberangi gurun ke oasis terakhir', target: 'oasis', reward: 260 },
 ];
 export const SIDE_TASKS = ['Kunjungi 16 landmark (codex [M])', 'Kumpulkan 80 ★ pecahan bintang', 'Jalan 🚶 motor 🏍 perahu ⛵ balon 🎈', 'Fast-travel dari peta [M]', 'Beli 3 upgrade [1-3]', 'Bicara dengan 20 NPC'];
-export const WORLD_NAME = 'Nusa Rimba II — 16 landmark, 12 quest, 80 pecahan bintang, 20 NPC';
+export const WORLD_NAME = 'Nusa Rimba III — 16 Landmarks, 12 Quests, 4 Ways to Travel';
 export const DEPTH_LINE = '16 LANDMARK • 12 QUEST • 80 ★ • 20 NPC • 4 CARA JALAN';
 export const UPGRADES = [
   { id: 'boots', name: 'Sepatu Rimba', cost: 60, desc: '+15% kecepatan jalan' },

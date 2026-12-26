@@ -1,4 +1,4 @@
-// Nusa Rimba II world simulation: 16 landmarks, 12 quests, 20 NPCs, 80 shards, foot/bike/boat/balloon.
+// Nusa Rimba III world simulation: 16 landmarks, 12 quests, 20 NPCs, 80 shards, foot/bike/boat/balloon.
 import { LANDMARKS, NPC_DEFS, PLAYER, QUESTS, UPGRADES, WORLD } from './config.js';
 import { clamp, dist, hash2, makeRng } from './random.js';
 
@@ -118,7 +118,7 @@ export function interact(state) {
     'Penambang Kristal': 'Kristal ungu Tambang Kristal berkilau seperti 80 pecahan bintang ★ di seluruh pulau.',
     'Kartografer Lila': 'Petaku mencatat 16 landmark, 12 quest, 20 NPC. Tekan M untuk codex & fast-travel!',
   };
-  state.dialog = { name: hit.n.name, text: lines[hit.n.name] || 'Selamat menjelajah Nusa Rimba II — 16 landmark! Tekan M untuk peta dunia & codex.', t: 5 };
+  state.dialog = { name: hit.n.name, text: lines[hit.n.name] || 'Selamat menjelajah Nusa Rimba III — 16 landmark di horizon! Tekan M untuk peta dunia & codex.', t: 5 };
   if (state.quest === 0 && hit.n.name === 'Kapten Sari') completeQuest(state);
   return 'npc';
 }

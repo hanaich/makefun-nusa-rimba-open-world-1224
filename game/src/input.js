@@ -1,4 +1,4 @@
-// Nusa Rimba II input: WASD/arrows steer foot/bike/boat/balloon, E interact, M/F map, upgrades, fast travel.
+// Nusa Rimba III input: WASD/arrows steer foot/bike/boat/balloon, E interact, M/F map, upgrades, fast travel.
 export function createInput(onAction) {
   const keys = { left: false, right: false, up: false, down: false, sprint: false };
   const map = {
@@ -8,7 +8,7 @@ export function createInput(onAction) {
   };
   addEventListener('keydown', e => {
     if (map[e.code]) { keys[map[e.code]] = true; e.preventDefault(); return; }
-    if (e.repeat) return;
+    if (e.repeat) return; // one press, one action — no key-repeat double mounts
     if (e.code === 'KeyE' || e.code === 'Enter' || e.code === 'Space') onAction('interact');
     else if (e.code === 'KeyM' || e.code === 'KeyF' || e.code === 'Tab') { onAction('map'); e.preventDefault(); }
     else if (e.code === 'Escape') onAction('close');
