@@ -1,4 +1,4 @@
-// Tiny static server for playing Nusa Rimba II locally: `node serve.ts --port 8080` serves game/
+// Tiny static server for playing Nusa Rimba III locally: `node serve.ts --port 8080` serves game/
 // with correct MIME types and refuses any path outside game/. Development convenience only.
 import { createReadStream, statSync } from 'node:fs';
 import { createServer } from 'node:http';
@@ -30,4 +30,4 @@ createServer((request, response) => {
   } catch { response.writeHead(404).end('not found'); return; }
   response.writeHead(200, { 'Content-Type': MIME[extname(file)] ?? 'application/octet-stream', 'Content-Length': size });
   createReadStream(file).pipe(response);
-}).listen(port, () => console.log(`Nusa Rimba II (16 landmarks) at http://localhost:${port}/  (shots: ?shot=cover|boat|map|summit&seed=7)`));
+}).listen(port, () => console.log(`Nusa Rimba III (16 landmarks, 12 quests) at http://localhost:${port}/  (shots: ?shot=cover|boat|map|summit&seed=7)`));

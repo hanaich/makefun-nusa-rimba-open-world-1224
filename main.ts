@@ -1,4 +1,4 @@
-// Nusa Rimba II hand-in (16 landmarks, 12 quests, 80 shards): copies game/ + screenshots/ and writes
+// Nusa Rimba III hand-in (16 landmarks, 12 quests, 80 shards): copies game/ + screenshots/ and writes
 // dossier.json with the vendored make.fun library, under the scorer's caps. Run locally with
 // `mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts`; play locally with `node serve.ts`.
 import { cpSync, existsSync, mkdirSync, writeFileSync } from 'node:fs';
@@ -23,7 +23,7 @@ if (existsSync(join(here, 'screenshots'))) {
 }
 try {
   writeFileSync(join(out, 'dossier.json'), buildDossier(out, caps));
-  console.log('dossier.json written for Nusa Rimba II — 16 landmarks, 12 quests, 80 shards, 20 NPCs, foot/bike/boat/balloon');
+  console.log('dossier.json written for Nusa Rimba III — 16 landmarks, 12 quests, 80 shards, 20 NPCs, foot/bike/boat/balloon');
 } catch (err) {
   if (!(err instanceof DossierError)) throw err;
   console.error(`dossier refused: ${err.message}`);
